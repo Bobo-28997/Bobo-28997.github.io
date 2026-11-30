@@ -1,7 +1,7 @@
 /* ============================================================
  * main.js — 全站行为
  * 首页（data-page="home"）：只做导航高亮（全站通用：高亮 + 移动端汉堡菜单）。
- * 列表页（works / plugins / daily / treasures）：渲染卡片、date 倒序、
+ * 列表页（works / creations / daily / treasures）：渲染卡片、date 倒序、
  * 前端搜索（防抖 200ms）、计数播报、空状态、tag 点击过滤。
  *
  * 安全约定：所有来自数据文件的动态文本一律用 textContent 写入，

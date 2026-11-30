@@ -56,5 +56,15 @@ window.SiteData.daily = [
     body: "潮玩星球工作人员的服务态度一如既往的非常差，东西本身还是可以的。获得了最想要的冻峰龙的徽章。",
     images: ["../assets/images/daily/cafe1.webp"],
     link: ""
+  },
+  {
+    id: "daily-2026-006",
+    date: "2026-11-21",
+    title: "Weplay2026!",
+    tags: ["独立游戏展"],
+    summary: "化身商人试玩新游戏！",
+    body: "和匹诺曹的谎言和杀戮尖塔的开发者合影与签名了！",
+    images: ["../assets/images/daily/weplay1.webp"],
+    link: ""
   }
 ];

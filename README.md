@@ -9,7 +9,7 @@
 .
 ├── index.html                  # 个人主页（简介 / 技能 / 经历时间线）
 ├── works/index.html            # 工作作品（博客流 + 搜索）
-├── plugins/index.html          # 个人插件（RPG Maker 插件博客流 + 搜索）
+├── creations/index.html        # 个人作品（插件 / 小工具 / 创作笔记 + 搜索）
 ├── daily/index.html            # 日常娱乐（博客流 + 搜索）
 ├── treasures/index.html        # 洋葱宝藏（博客流 + 搜索，网格布局）
 ├── 404.html                    # 自动逐级回退跳回首页
@@ -18,7 +18,7 @@
 │   ├── css/style.css           # 设计 token + 全部样式（改主题色在这里）
 │   ├── js/
 │   │   ├── data-works.js       # 工作作品数据
-│   │   ├── data-plugins.js     # 个人插件数据
+│   │   ├── data-creations.js   # 个人作品数据
 │   │   ├── data-daily.js       # 日常娱乐数据
 │   │   ├── data-treasures.js   # 洋葱宝藏数据
 │   │   ├── onions.js           # SVG 洋葱模板（空状态 / 图片占位）
@@ -26,7 +26,7 @@
 │   └── images/
 │       ├── avatar/             # 头像（替换 hero 里的占位 SVG）
 │       ├── works/              # 工作作品配图
-│       ├── plugins/            # 个人插件配图
+│       ├── creations/          # 个人作品配图
 │       ├── daily/              # 日常配图
 │       └── treasures/          # 宝藏配图
 └── README.md
@@ -43,7 +43,7 @@ python -m http.server 8080 --bind 127.0.0.1 --directory .
 
 ## 如何新增一条内容
 
-1. 打开对应板块的数据文件：`assets/js/data-works.js`、`data-plugins.js`、`data-daily.js` 或 `data-treasures.js`。
+1. 打开对应板块的数据文件：`assets/js/data-works.js`、`data-creations.js`、`data-daily.js` 或 `data-treasures.js`。
 2. **复制一个完整的 `{ ... }` 对象**，粘贴到数组里任意位置（顺序无所谓，页面会按日期倒序自动排列）。
 3. 逐个修改字段：
 
